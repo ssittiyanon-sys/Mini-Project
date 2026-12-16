@@ -1,0 +1,11 @@
+@_01_BACKEND_MATCHMAKING_HostAddress = http://localhost:5198
+
+GET {{_01_BACKEND_MATCHMAKING_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{_01_BACKEND_MATCHMAKING_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
